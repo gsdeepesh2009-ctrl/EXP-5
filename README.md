@@ -2,7 +2,7 @@
 
 | **Name:** | G S Deepesh | **Reg. No.:** | 26018103 |
 |---|---|---|---|
-| **Date:** | 03/12/2026 | **Batch / Section:** | 19EE305 |
+| **Date:** | 03/12/2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
